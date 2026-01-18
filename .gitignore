@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+tensorflow_datasets/
+*.h5
+.DS_Store
